@@ -51,7 +51,7 @@ router.post('/', contactLimiter, async (req, res) => {
       `*Subject:* ${sSubject}\n\n` +
       `*Message:*\n${sMessage}\n\n` +
       `*Submitted:* ${now} (NY)\n` +
-      `*Website:* https://abdelhakhaddani.github.io/portfolio`;
+      `*Website:* https://abdelhak-h.github.io/portfolio`;
 
     tg.sendMessage(adminId, tgText).catch(e =>
       logger.error('Failed to send contact Telegram notification', e)

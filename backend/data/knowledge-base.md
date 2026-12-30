@@ -10,7 +10,7 @@
 - **Professional Title:** CAD Drafter & 3D Visualization Designer
 - **Location:** Staten Island, New York, NY 10304
 - **Work Authorization:** Authorized to work in the United States for any employer. Open to relocation.
-- **Portfolio Website:** https://abdelhakhaddani.github.io/portfolio
+- **Portfolio Website:** https://abdelhak-h.github.io/portfolio
 
 ---
 

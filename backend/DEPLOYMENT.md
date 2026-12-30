@@ -6,7 +6,7 @@ The bot backend is a Node.js/Express server that lives in the `backend/` folder.
 The static portfolio site (GitHub Pages) and this backend are **separate**.
 
 ```
-Static site   → https://abdelhakhaddani.github.io/portfolio  (GitHub Pages)
+Static site   → https://abdelhak-h.github.io/portfolio  (GitHub Pages)
 Bot backend   → https://your-app.up.railway.app              (Railway / Render / any Node host)
 ```
 
@@ -55,7 +55,7 @@ WEBHOOK_SECRET=            (random string from Step 1)
 PORT=3000
 NODE_ENV=production
 BACKEND_URL=               (set AFTER deploy — the Railway URL)
-ALLOWED_ORIGINS=https://abdelhakhaddani.github.io
+ALLOWED_ORIGINS=https://abdelhak-h.github.io
 ```
 
 6. Deploy — Railway gives you a URL like `https://your-app.up.railway.app`
